@@ -1,0 +1,32 @@
+{
+  "_readme": "Edit this file to change the site. Push to GitHub and it redeploys in about a minute.",
+  "name": "Philanthropic Studios",
+  "url": "https://philanthropicstudios.com",
+  "email": "talmage@philanthropicstudios.com",
+  "youtubeChannelId": "UCKe79Ja6w1Q3t6eeBC9S1LQ",
+  "latestVideoCount": 6,
+  "latestShortsCount": 8,
+  "socials": {
+    "youtube": "https://www.youtube.com/@philanthropic.studios?sub_confirmation=1",
+    "instagram": "https://www.instagram.com/philanthropic.studios/",
+    "tiktok": "https://www.tiktok.com/@philanthropic.studios",
+    "facebook": "https://www.facebook.com/philanthropic.studios"
+  },
+  "socialHandles": {
+    "youtube": "@philanthropic.studios",
+    "instagram": "@philanthropic.studios",
+    "tiktok": "@philanthropic.studios",
+    "facebook": "Philanthropic Studios"
+  },
+  "fundraisersAllUrl": "https://www.giverstories.com/partners/philanthropic-studios",
+  "fundraisers": [
+    {
+      "title": "Help Ladale Get His Own Car and Provide for His Family",
+      "person": "Ladale",
+      "location": "Salt Lake City, UT",
+      "goal": 5000,
+      "url": "https://www.giverstories.com/campaigns/talmage-bratt-1796925821653",
+      "blurb": "Ladale drives for Uber in a rented car. Owning his own car would let him keep more of what he earns and help his family get ahead on rent and bills."
+    }
+  ]
+}
