@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-16T16:50:28.186Z",
+  "updated": "2026-12-16T20:50:02.013Z",
   "long": [
     {
       "id": "hU_r1cE14FM",
       "title": "I Took a Panhandling Dad to the Gym. Then We Gave Him $1,000",
       "published": "2026-12-10T17:00:34+00:00",
-      "views": 584
+      "views": 589
     },
     {
       "id": "wE4xjdvUnKE",
       "title": "I Took a Homeless Utah Fan to the Holy War (I'm a BYU Fan)",
       "published": "2026-11-21T14:30:11+00:00",
-      "views": 1189
+      "views": 1191
     },
     {
       "id": "g5xVpf8HAd8",
       "title": "What Life Is Really Like Inside an Orphanage in Mexico",
       "published": "2026-11-08T18:54:35+00:00",
-      "views": 642
+      "views": 644
     },
     {
       "id": "T4XDoY6xTII",
       "title": "My Wife Said Never Do This Safari Again (Maasai Mara)",
       "published": "2026-10-29T17:02:57+00:00",
-      "views": 977
+      "views": 978
     },
     {
       "id": "VodMIA7OwQE",
@@ -41,7 +41,7 @@
       "id": "mDvH9KI4ujI",
       "title": "I Spent 5 Days Inside a Refugee Camp",
       "published": "2026-05-31T19:30:22+00:00",
-      "views": 2467
+      "views": 2469
     },
     {
       "id": "v_KM3V-GWNo",
@@ -94,28 +94,34 @@
   ],
   "shorts": [
     {
+      "id": "psbHQkP3Pks",
+      "title": "\"I hate every minute of this\" 🥺",
+      "published": "2026-12-16T19:50:59+00:00",
+      "views": 462
+    },
+    {
       "id": "zb7ayAUK2Os",
       "title": "It started with a simple hello #shorts",
       "published": "2026-12-15T20:39:52+00:00",
-      "views": 1420
+      "views": 1508
     },
     {
       "id": "fdx_OWIz2j4",
       "title": "Does anyone know him?? 🥺😭",
       "published": "2026-12-14T18:31:44+00:00",
-      "views": 1492
+      "views": 1496
     },
     {
       "id": "Bp71mnTB9l8",
       "title": "He waved at every car that passed him 🥹",
       "published": "2026-12-14T17:18:41+00:00",
-      "views": 1664
+      "views": 1681
     },
     {
       "id": "iHnG0E4Pu1c",
       "title": "\"I just want to be able to do the father thing\" ❤️",
       "published": "2026-12-04T20:08:17+00:00",
-      "views": 1647
+      "views": 1649
     },
     {
       "id": "s8FLmwaga2Y",
@@ -139,7 +145,7 @@
       "id": "d3NdPrvTxYY",
       "title": "PT 2 - Handed out 50 fresh burgers to the homeless and met Jerry, you won't believe his story ❤️",
       "published": "2026-11-24T19:23:22+00:00",
-      "views": 3314
+      "views": 3316
     },
     {
       "id": "rsvwja2iY0Q",
@@ -169,19 +175,13 @@
       "id": "bJhUcBZGVAI",
       "title": "I Had an Extra Ticket to the BYU Game | Matt Part 4",
       "published": "2026-11-13T18:10:11+00:00",
-      "views": 2830
+      "views": 2832
     },
     {
       "id": "31SsPMWoD-M",
       "title": "Homeless to Brand New: First Haircut in 6 Years | Matt Part 3",
       "published": "2026-11-13T18:03:46+00:00",
       "views": 7530
-    },
-    {
-      "id": "hOGpS61kBDc",
-      "title": "He was homeless before this haircut",
-      "published": "2026-11-11T21:11:32+00:00",
-      "views": 2045
     }
   ]
 }
